@@ -292,7 +292,7 @@ else:
         "從國小認識到現在，我最想留住的風景一直都是妳。以前我們只是同學、是朋友，但現在我想換一個身分陪在妳身邊。"
         "想了很久，還是決定直接問妳一次——"
     )
-    st.markdown("### **「那妳覺得，我們現在的關係是……？」**")
+    st.markdown("### **「妳覺得我們現在的關係是……？」**")
     st.divider()
 
     relation_options = [
@@ -323,6 +323,7 @@ else:
         st.write(
             f"{st.session_state.user_name}，從國小認識到現在，今天終於是**我的女朋友**了。"
         )
+        st.write("謝謝妳的回答🙂")
         st.divider()
 
         public_options = [
@@ -350,7 +351,7 @@ else:
             st.success(f"收到！尊重妳的想法（{public_choice}）。")
 
     elif st.session_state.relation_choice == "1. 朋友":
-        st.info("朋友當然也很好，但我還是想偷偷問一句：確定不考慮再給「2」一次機會 😏")
+        st.info("收到😉！我們是朋友關係，謝謝妳的回答🙂")
 
     elif st.session_state.relation_choice == "3. 沒關係":
-        st.warning("怎麼可能沒關係，妳對我來說一直都很重要，再給妳一次機會😊")
+        st.warning("妳確定嗎？妳對我來說一直都很重要，再給妳一次機會😊")
